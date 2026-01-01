@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FERO - Luxury Furniture</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">FERO.</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fas fa-shopping-cart"></i> Cart
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="hero-image-container position-relative">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Luxurious Chair"
+                class="img-fluid hero-image"
+              />
+
+              <div
+                class="price-tag standing-lamp"
+                style="position: absolute; top: 30%; left: 15%"
+              >
+                <div class="price-tag-content">
+                  <span>Standing Lamp</span>
+                  <span>$180.00</span>
+                </div>
+                <div class="price-tag-pointer"></div>
+              </div>
+
+              <div
+                class="price-tag luxury-sofa"
+                style="position: absolute; top: 50%; left: 20%"
+              >
+                <div class="price-tag-content">
+                  <span>Luxury Sofa</span>
+                  <span>$800.00</span>
+                </div>
+                <div class="price-tag-pointer"></div>
+              </div>
+
+              <button class="btn btn-primary shop-now-btn">
+                Shop Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <h1 class="display-4 fw-bold mb-4">LUXURIOUS CHAIR SUPER COMFY!</h1>
+
+            <div class="accordion" id="productAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingChair">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseChair"
+                  >
+                    CHAIR
+                  </button>
+                </h2>
+                <div
+                  id="collapseChair"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#productAccordion"
+                >
+                  <div class="accordion-body">
+                    <div class="d-flex flex-wrap gap-2">
+                      <div
+                        class="product-thumbnail"
+                        data-product="luxury-chair"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Luxury Chair"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div
+                        class="product-thumbnail"
+                        data-product="wooden-chair"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Wooden Chair"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div
+                        class="product-thumbnail"
+                        data-product="rocking-chair"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Rocking Chair"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="sofa-chair">
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Sofa Chair"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTable">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTable"
+                  >
+                    TABLE
+                  </button>
+                </h2>
+                <div
+                  id="collapseTable"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#productAccordion"
+                >
+                  <div class="accordion-body">
+                    <div class="d-flex flex-wrap gap-2">
+                      <div
+                        class="product-thumbnail"
+                        data-product="dining-table"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Dining Table"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div
+                        class="product-thumbnail"
+                        data-product="coffee-table"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Coffee Table"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="side-table">
+                        <img
+                          src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Side Table"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSofa">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseSofa"
+                  >
+                    SOFA
+                  </button>
+                </h2>
+                <div
+                  id="collapseSofa"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#productAccordion"
+                >
+                  <div class="accordion-body">
+                    <div class="d-flex flex-wrap gap-2">
+                      <div class="product-thumbnail" data-product="luxury-sofa">
+                        <img
+                          src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Luxury Sofa"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="modern-sofa">
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Modern Sofa"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div
+                        class="product-thumbnail"
+                        data-product="sectional-sofa"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Sectional Sofa"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingLamp">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseLamp"
+                  >
+                    LAMP
+                  </button>
+                </h2>
+                <div
+                  id="collapseLamp"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#productAccordion"
+                >
+                  <div class="accordion-body">
+                    <div class="d-flex flex-wrap gap-2">
+                      <div
+                        class="product-thumbnail"
+                        data-product="standing-lamp"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Standing Lamp"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="table-lamp">
+                        <img
+                          src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Table Lamp"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="floor-lamp">
+                        <img
+                          src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Floor Lamp"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingMore">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseMore"
+                  >
+                    MORE
+                  </button>
+                </h2>
+                <div
+                  id="collapseMore"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#productAccordion"
+                >
+                  <div class="accordion-body">
+                    <div class="d-flex flex-wrap gap-2">
+                      <div class="product-thumbnail" data-product="decor">
+                        <img
+                          src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Decor"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="rugs">
+                        <img
+                          src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Rugs"
+                          class="img-fluid"
+                        />
+                      </div>
+                      <div class="product-thumbnail" data-product="cushions">
+                        <img
+                          src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                          alt="Cushions"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="new-arrivals-section py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center mb-4">
+          <div class="col-md-6">
+            <h2 class="display-5 fw-bold">NEW ARRIVALS</h2>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p class="lead">
+              There's something truly remarkable about our eco-friendly
+              materials, and it's not just their stunning appearance.
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12">
+            <div
+              id="productSlider"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4">
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Luxury Wooden Chair"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Luxury Wooden Chair</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Wooden Small Cabinet"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Wooden Small Cabinet</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Nodded Chair"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Nodded Chair</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Sofa Chair"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Sofa Chair</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4">
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Dining Table"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Dining Table</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Coffee Table"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Coffee Table</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Standing Lamp"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Standing Lamp</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="product-card">
+                        <img
+                          src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                          alt="Luxury Sofa"
+                          class="img-fluid"
+                        />
+                        <div class="product-info">
+                          <h5>Luxury Sofa</h5>
+                          <button
+                            class="btn btn-sm btn-outline-primary add-to-cart"
+                          >
+                            <i class="fas fa-plus"></i> Add to cart
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#productSlider"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#productSlider"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-us-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+              alt="About Us"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold mb-4">
+              AN INNOVATIVE TEMPLATE IDEAL FOR INTERIOR DESIGN FIRMS AND ANYONE
+              SEEKING A SIMPLE, STYLISH, AND IMPACTFUL METHOD TO SHARE THEIR
+              WORK WITH A DELIGHTFUL USER EXPERIENCE.
+            </h2>
+            <p>
+              There's an undeniable wonder to our environmentally friendly
+              materials that transcends mere aesthetics. Beyond their visual
+              appeal, these materials embody a commitment to sustainability,
+              showcasing the harmony between innovative design and ecological
+              responsibility.
+            </p>
+            <p>
+              With each piece crafted from eco-conscious materials, we not only
+              enhance the beauty of our surroundings but also contribute
+              positively to the health of our planet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars-section py-5 bg-light">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-12 text-center">
+            <h2 class="display-5 fw-bold">
+              UNVEILING 4 PILLARS OF DISTINCTION
+            </h2>
+            <p>
+              We take pride in presenting an unparalleled fusion of design and
+              functionality, encapsulated in our four pillars of distinction.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="pillar-card p-4 bg-white rounded shadow-sm">
+              <div class="d-flex align-items-start">
+                <div class="me-3">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 2L14.5 7.5L20 10L14.5 12.5L12 18L9.5 12.5L4 10L9.5 7.5Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="h5">Unique</h3>
+                  <p>
+                    Explore our collection of distinctive furniture pieces that
+                    add character and style to any space. From sleek modern
+                    designs to vintage-inspired classics, each piece in our
+                    selection is carefully curated to offer uniqueness and
+                    charm.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-3">
+                <img
+                  src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                  alt="Unique Design"
+                  class="img-fluid rounded"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="pillar-card p-4 bg-white rounded shadow-sm">
+              <div class="d-flex align-items-start">
+                <div class="me-3">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 2L14.5 7.5L20 10L14.5 12.5L12 18L9.5 12.5L4 10L9.5 7.5Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="h5">Materials</h3>
+                  <p>
+                    Our commitment to quality begins with the materials we
+                    select. We source sustainable, durable, and beautiful
+                    materials that stand the test of time while respecting our
+                    environment.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-3">
+                <img
+                  src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                  alt="Quality Materials"
+                  class="img-fluid rounded"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="pillar-card p-4 bg-white rounded shadow-sm">
+              <div class="d-flex align-items-start">
+                <div class="me-3">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 2L14.5 7.5L20 10L14.5 12.5L12 18L9.5 12.5L4 10L9.5 7.5Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="h5">Comfort</h3>
+                  <p>
+                    We believe furniture should be as comfortable as it is
+                    beautiful. Our designs prioritize ergonomics and relaxation,
+                    ensuring every piece provides the perfect blend of style and
+                    comfort.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-3">
+                <img
+                  src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                  alt="Comfortable Furniture"
+                  class="img-fluid rounded"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="pillar-card p-4 bg-white rounded shadow-sm">
+              <div class="d-flex align-items-start">
+                <div class="me-3">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 2L14.5 7.5L20 10L14.5 12.5L12 18L9.5 12.5L4 10L9.5 7.5Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="h5">Functionality</h3>
+                  <p>
+                    Every piece we create serves a purpose beyond aesthetics.
+                    Our furniture is designed with practicality in mind,
+                    offering smart storage solutions and versatile
+                    configurations for modern living.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-3">
+                <img
+                  src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                  alt="Functional Design"
+                  class="img-fluid rounded"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-instagram-section py-5">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold mb-4">
+              GET YOUR MONTHLY UPDATES AND OFFERS!
+            </h2>
+            <form class="newsletter-form">
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter Your Email"
+                  required
+                />
+                <button class="btn btn-dark" type="submit">SEND</button>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-6 d-flex align-items-center">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+              alt="Newsletter Image"
+              class="img-fluid rounded"
+            />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12 text-center mb-4">
+            <h2 class="display-5 fw-bold">INSTAGRAM</h2>
+            <p class="lead">@FERO</p>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+          <div class="col-6 col-md-3">
+            <img
+              src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+              alt="Instagram Post"
+              class="img-fluid rounded"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer bg-white border-top pt-5 pb-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5>FERO.</h5>
+            <p>
+              Creating beautiful, functional spaces with sustainable materials
+              since 2020.
+            </p>
+          </div>
+          <div class="col-md-2 mb-4">
+            <h6>Features</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-decoration-none">Product</a></li>
+              <li><a href="#" class="text-decoration-none">Service</a></li>
+              <li><a href="#" class="text-decoration-none">Payment</a></li>
+              <li>
+                <a href="#" class="text-decoration-none">New Arrival</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2 mb-4">
+            <h6>Company</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-decoration-none">Shipping</a></li>
+              <li><a href="#" class="text-decoration-none">Blog</a></li>
+              <li><a href="#" class="text-decoration-none">Return</a></li>
+              <li><a href="#" class="text-decoration-none">Privacy</a></li>
+            </ul>
+          </div>
+          <div class="col-md-2 mb-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-decoration-none">FAQ</a></li>
+              <li><a href="#" class="text-decoration-none">Help</a></li>
+              <li><a href="#" class="text-decoration-none">Contact</a></li>
+              <li><a href="#" class="text-decoration-none">Checkout</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 text-center mt-4">
+            <p class="mb-0">&copy; Fero 2024 | All Right Reserved</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
